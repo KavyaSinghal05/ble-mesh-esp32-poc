@@ -1,0 +1,12 @@
+# ESP-IDF specific
+build/
+sdkconfig.old
+dependencies.lock
+
+# Editor/OS specific
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
